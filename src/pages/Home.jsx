@@ -80,25 +80,28 @@ function Home() {
                     >
 
                         <button
+                            style={{
+                                padding: "12px 30px",
+                            }}
                             className="bg-blue-500 hover:bg-blue-600
-                                       px-6 sm:px-8 xl:px-10
-                                       py-3 xl:py-4
-                                       text-base xl:text-lg font-semibold
-                                       rounded-full text-white
-                                       transition-all duration-300"
+               text-base xl:text-lg font-semibold
+               rounded-full text-white
+               transition-all duration-300"
                         >
                             Explore More
                         </button>
 
                         <button
-                            className="border border-white/50
-                                       hover:bg-white hover:text-[#07152e]
-                                       px-6 sm:px-7 py-3
-                                       text-sm sm:text-base
-                                       rounded-full transition"
-                        >
-                            Admission Enquiry
-                        </button>
+    style={{
+        padding: "12px 30px",
+    }}
+    className="border border-white/50
+               hover:bg-white hover:text-[#07152e]
+               text-base xl:text-lg
+               rounded-full transition"
+>
+    Admission Enquiry
+</button>
 
                     </div>
 

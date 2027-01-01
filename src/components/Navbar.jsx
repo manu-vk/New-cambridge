@@ -3,6 +3,7 @@ import { menuItems } from "../data/navigation";
 import schoolLogo from "../assets/new-logo-1.png";
 import { Link } from "react-router-dom";
 import { Phone, Mail, ChevronDown, Menu, X } from "lucide-react";
+import { School, GraduationCap, BookOpen } from "lucide-react";
 
 function Navbar() {
   const [mobileOpen, setMobileOpen] = useState(false);
@@ -99,15 +100,18 @@ function Navbar() {
                          gap-40 uppercase text-sm font-medium
                          border-b border-black/30 text-gray-600"
             >
-              <div className="hover:text-blue-500 cursor-pointer transition-colors duration-300">
+              <div className="flex items-center gap-2 text-gray-500 hover:text-blue-500 cursor-pointer transition-colors duration-300">
+                <School size={16} />
                 New Cambridge public school
               </div>
 
-              <div className="hover:text-blue-500 cursor-pointer transition-colors duration-300">
+              <div className="flex items-center gap-2 text-gray-500 hover:text-blue-500 cursor-pointer transition-colors duration-300">
+                <GraduationCap size={16} />
                 New Cambridge high school
               </div>
 
-              <div className="hover:text-blue-500 cursor-pointer transition-colors duration-300">
+              <div className="flex items-center gap-2 text-gray-500 hover:text-blue-500 cursor-pointer transition-colors duration-300">
+                <BookOpen size={16} />
                 CKM
               </div>
             </div>
@@ -128,16 +132,17 @@ function Navbar() {
                   </button>
 
                   <div
-                    className="absolute left-0 top-full z-50
-                               invisible opacity-0 translate-y-2
-                               group-hover:visible group-hover:opacity-100
-                               group-hover:translate-y-0
-                               group-focus-within:visible
-                               group-focus-within:opacity-100
-                               group-focus-within:translate-y-0
-                               transition-all duration-300
-                               bg-white shadow-xl rounded-xl
-                               min-w-56 py-2 normal-case"
+                    className={`absolute top-full z-50
+    ${item.title === "Why Us" ? "right-0" : "left-0"}
+    invisible opacity-0 translate-y-2
+    group-hover:visible group-hover:opacity-100
+    group-hover:translate-y-0
+    group-focus-within:visible
+    group-focus-within:opacity-100
+    group-focus-within:translate-y-0
+    transition-all duration-300
+    bg-white shadow-xl rounded-xl
+    min-w-56 py-2 normal-case`}
                   >
                     {item.children.map((child) => (
                       <a
@@ -219,9 +224,8 @@ function Navbar() {
 
                 <ChevronDown
                   size={18}
-                  className={`transition-transform duration-300 ${
-                    activeDropdown === item.title ? "rotate-180" : ""
-                  }`}
+                  className={`transition-transform duration-300 ${activeDropdown === item.title ? "rotate-180" : ""
+                    }`}
                 />
               </button>
 
