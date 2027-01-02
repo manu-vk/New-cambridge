@@ -3,6 +3,7 @@ import Navbar from "./components/Navbar";
 import Home from "./pages/Home";
 import WhyUs from "./pages/whyus";
 
+
 function App() {
   return (
     <BrowserRouter>
