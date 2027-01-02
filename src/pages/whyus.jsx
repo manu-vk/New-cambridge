@@ -36,7 +36,7 @@ function WhyUs() {
                 </p>
 
                 <h2 className="text-4xl md:text-5xl font-bold text-gray-800 mb-6">
-                    Why <span className="text-orange-500">New Cambridge?</span>
+                    Why <span className="text-orange-500">New Cambridge Public School?</span>
                 </h2>
 
                 <p className="text-gray-600 text-lg leading-8 max-w-4xl mx-auto">

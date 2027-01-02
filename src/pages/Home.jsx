@@ -2,6 +2,7 @@ import { useState, useEffect } from "react";
 import { banners } from "../data/bannerData";
 import AboutSection from "./AboutSection";
 import WhyUs from "./whyus";
+import Academics from "./Academics";
 
 
 
@@ -126,6 +127,7 @@ function Home() {
         </section>
          <AboutSection />
          <WhyUs/>
+         <Academics />
          </>
     );
 }

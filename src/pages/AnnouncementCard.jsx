@@ -28,7 +28,7 @@ function Announcementcard() {
 
     return (
          <>
-       <div className="w-full max-w-5xl mx-auto mt-10 relative overflow-hidden rounded-2xl shadow-xl">
+       <div className="w-full max-w-7xl mx-auto mt-10 relative overflow-hidden rounded-2xl shadow-xl">
 
             <img
                 src={images[currentIndex]}

@@ -1,4 +1,9 @@
-
+import {
+  BookOpen,
+  GraduationCap,
+  ClipboardCheck,
+  Lightbulb,
+} from "lucide-react";
 export const menuItems = [
   {
   title: "Home",
@@ -63,3 +68,37 @@ export const menuItems = [
   path: "/whyUs",
 },
 ];
+// ----------------------------------------------
+export const academicFeatures = [
+    {
+    number: "01",
+    title: "Structured Curriculum",
+    description: "...",
+    color: "bg-blue-600",
+    accent: "#2563EB",
+    icon: BookOpen,
+},
+{
+    number: "02",
+    title: "Engaging Learning",
+    description: "...",
+    color: "bg-orange-500",
+    accent: "#F97316",
+    icon: GraduationCap,
+},
+{
+    number: "03",
+    title: "Continuous Assessment",
+    description: "...",
+    color: "bg-emerald-600",
+    accent: "#4169A1",
+    icon: ClipboardCheck,
+},
+{
+    number: "04",
+    title: "Confident Learners",
+    description: "...",
+    color: "bg-purple-600",
+    accent: "#9333EA",
+    icon: Lightbulb,
+},]
