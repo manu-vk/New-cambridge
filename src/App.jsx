@@ -11,7 +11,7 @@ function App() {
 
       <Routes>
         <Route path="/" element={<Home />} />
-        <Route path="/why-us" element={<WhyUs />} />
+        <Route path="/whyus" element={<WhyUs />} />
       </Routes>
     </BrowserRouter>
   );

@@ -60,6 +60,6 @@ export const menuItems = [
 },
   {
   title: "Why Us",
-  path: "/why-us",
+  path: "/whyUs",
 },
 ];
