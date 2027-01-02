@@ -1,8 +1,7 @@
 import { BrowserRouter, Routes, Route } from "react-router-dom";
 import Navbar from "./components/Navbar";
 import Home from "./pages/Home";
-import WhyUs from "./pages/whyus";
-
+import WhyUs from "./pages/Whyus.jsx";
 
 function App() {
   return (
