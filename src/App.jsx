@@ -1,7 +1,7 @@
 import { BrowserRouter, Routes, Route } from "react-router-dom";
 import Navbar from "./components/Navbar";
 import Home from "./pages/Home";
-import WhyUs from "./pages/Whyus.jsx";
+import WhyUs from "./pages/whyus";
 
 function App() {
   return (
@@ -10,7 +10,7 @@ function App() {
 
       <Routes>
         <Route path="/" element={<Home />} />
-        <Route path="/whyus" element={<WhyUs />} />
+        <Route path="/whyus" element={<WhyUs/>} />
       </Routes>
     </BrowserRouter>
   );
