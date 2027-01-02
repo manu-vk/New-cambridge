@@ -17,7 +17,7 @@ function Navbar() {
         <div
           className="flex h-full w-full flex-col sm:flex-row
                      items-center justify-center
-                     gap-2 sm:gap-4 lg:gap-8 xl:gap-120
+                     gap-2 sm:gap-4 lg:gap-5 xl:gap-90
                      px-3 py-2 xl:px-0 xl:py-0"
         >
           <div
@@ -34,7 +34,6 @@ function Navbar() {
               <Phone size={15} />
               <span>+91 99003 24860</span>
             </a>
-
             <a
               href="mailto:newcambridge.schl@gmail.com"
               className="flex items-center gap-2
@@ -116,47 +115,58 @@ function Navbar() {
               </div>
             </div>
 
-            <div className="h-20 flex items-center uppercase text-sm font-medium gap-7">
+            <div className="h-20 flex items-center normal-case text-sm font-medium gap-7">
               {menuItems.map((item) => (
                 <div
                   key={item.title}
                   className="relative group h-full flex items-center"
                 >
-                  <button
-                    className="flex items-center text-gray-600 gap-1
-                               hover:text-blue-500 cursor-pointer
-                               transition-colors duration-300"
-                  >
-                    {item.title}
-                    <ChevronDown size={14} />
-                  </button>
-
-                  <div
-                    className={`absolute top-full z-50
-    ${item.title === "Why Us" ? "right-0" : "left-0"}
-    invisible opacity-0 translate-y-2
-    group-hover:visible group-hover:opacity-100
-    group-hover:translate-y-0
-    group-focus-within:visible
-    group-focus-within:opacity-100
-    group-focus-within:translate-y-0
-    transition-all duration-300
-    bg-white shadow-xl rounded-xl
-    min-w-56 py-2 normal-case`}
-                  >
-                    {item.children.map((child) => (
-                      <a
-                        key={child}
-                        href="#"
-                        className="flex items-center justify-center
-                                   px-6 py-15 text-center text-gray-700
-                                   hover:text-blue-600 hover:bg-blue-50
-                                   transition-colors duration-200 rounded-lg"
+                  {item.children?.length > 0 ? (
+                    <>
+                      <button
+                        className="flex items-center text-gray-600 gap-1
+                     hover:text-blue-500 cursor-pointer
+                     transition-colors duration-300"
                       >
-                        {child}
-                      </a>
-                    ))}
-                  </div>
+                        {item.title}
+                        <ChevronDown size={14} />
+                      </button>
+
+                      <div
+                        className="absolute top-full left-0 z-50
+                     invisible opacity-0 translate-y-2
+                     group-hover:visible group-hover:opacity-100
+                     group-hover:translate-y-0
+                     group-focus-within:visible
+                     group-focus-within:opacity-100
+                     transition-all duration-300
+                     bg-white shadow-xl rounded-xl
+                     min-w-56 py-1 normal-case
+                     flex flex-col gap-2"
+                      >
+                        {item.children.map((child) => (
+                          <a
+                            key={child}
+                            href="#"
+                            className="flex items-center justify-center
+                         px-6 py-2 text-center text-gray-700
+                         hover:text-blue-600 hover:bg-blue-50
+                         transition-colors duration-200 rounded-lg"
+                          >
+                            {child}
+                          </a>
+                        ))}
+                      </div>
+                    </>
+                  ) : (
+                    <Link
+                      to={item.path}
+                      className="text-gray-600 hover:text-blue-500
+                   transition-colors duration-300"
+                    >
+                      {item.title}
+                    </Link>
+                  )}
                 </div>
               ))}
             </div>

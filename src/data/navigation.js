@@ -1,9 +1,9 @@
 
 export const menuItems = [
   {
-    title: "Home",
-    children: [""],
-  },
+  title: "Home",
+  path: "/",
+},
   {
     title: "About Us",
     children: [
@@ -11,69 +11,55 @@ export const menuItems = [
       "Vision & Mission",
       "Management",
       "Principal's Message",
-      "Our Staff",
+      "Chairman'message",
     ],
   },
   {
     title: "Academics",
     children: [
-      "Montessori",
-      "Primary",
-      "Middle School",
-      "Secondary",
-      "Curriculum",
+     "curiculam & subjects",
+     "Academics calender",
+     "Examinations",
+     "Learning Resources"
     ],
   },
   {
     title: "Admission",
     children: [
-      "Admission Process",
-      "Admission Enquiry",
-      "Fee Structure",
+      
     ],
   },
   {
     title: "Campus Life",
     children: [
-      "Student Life",
-      "Clubs",
-      "Sports",
-      "Activities",
+     "Club and Activities",
+     "student & School Achievments/Award"
     ],
   },
   {
     title: "Facilities",
     children: [
-      "Classrooms",
-      "Library",
-      "Science Lab",
-      "Computer Lab",
-      "Transport",
+      "Classrooms & Library",
+      "Labs and Computer room",
+      "Transport & Safety",
+      "Play ground & Medical"
     ],
   },
   {
     title: "News and Events",
     children: [
-      "Latest News",
-      "Upcoming Events",
-      "Achievements",
-      "Gallery",
+      "School News",
+      " Events Calender",
+      "Parents Portal",
+      "Photos & vedio Gallery",
     ],
   },
   {
-    title: "Contact Us",
-    children: [
-      "Contact Details",
-      "Location",
-      "Send Enquiry",
-    ],
-  },
+  title: "Contact Us",
+  path: "/contact",
+},
   {
-    title: "Why Us",
-    children: [
-      "Why Choose Us",
-      "Our Vision",
-      "Our Approach",
-    ],
-  },
+  title: "Why Us",
+  path: "/why-us",
+},
 ];
