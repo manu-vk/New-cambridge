@@ -3,6 +3,7 @@ import { banners } from "../data/bannerData";
 import AboutSection from "./AboutSection";
 import WhyUs from "./whyus";
 import Academics from "./Academics";
+import LatestEvents from "./LatestEvents";
 
 
 
@@ -25,7 +26,7 @@ function Home() {
             className="w-full
                        min-h-[500px] sm:min-h-[550px] lg:min-h-[650px]
                        bg-gradient-to-br from-[#07152e] via-[#102c55] to-[#061329]
-                       flex items-center overflow-hidden"
+                       flex items-center overflow-hidden "
         >
             <div
                 className="max-w-7xl w-full mx-auto
@@ -128,6 +129,7 @@ function Home() {
          <AboutSection />
          <WhyUs/>
          <Academics />
+         <LatestEvents />
          </>
     );
 }

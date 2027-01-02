@@ -144,18 +144,22 @@ function Navbar() {
                      min-w-56 py-1 normal-case
                      flex flex-col gap-2"
                       >
-                        {item.children.map((child) => (
-                          <a
-                            key={child}
-                            href="#"
-                            className="flex items-center justify-center
-                         px-6 py-2 text-center text-gray-700
-                         hover:text-blue-600 hover:bg-blue-50
-                         transition-colors duration-200 rounded-lg"
-                          >
-                            {child}
-                          </a>
-                        ))}
+                        {item.children.map((child) => {
+                          const childTitle = typeof child === "string" ? child : child.title;
+                          const childPath = typeof child === "string" ? "#" : child.path;
+
+                          return (
+                            <Link
+                              key={childTitle}
+                              to={childPath}
+                              className="block px-10 py-4 text-gray-700 text-center
+                 hover:text-blue-600 hover:bg-blue-50
+                 transition-colors duration-200"
+                            >
+                              {childTitle}
+                            </Link>
+                          );
+                        })}
                       </div>
                     </>
                   ) : (
@@ -243,19 +247,25 @@ function Navbar() {
 
               {activeDropdown === item.title && (
                 <div className="bg-white shadow-lg rounded-xl mb-3 py-2">
-                  {item.children.map((child) => (
-                    <a
-                      key={child}
-                      href="#"
-                      className="flex items-center justify-center
-                                 px-4 sm:px-6 py-3 sm:py-4
-                                 text-center text-gray-700
-                                 hover:text-blue-600 hover:bg-blue-50
-                                 transition-colors duration-200 rounded-lg"
-                    >
-                      {child}
-                    </a>
-                  ))}
+                  {item.children.map((child) => {
+                    const childTitle = typeof child === "string" ? child : child.title;
+                    const childPath = typeof child === "string" ? "#" : child.path;
+
+                    return (
+                      <Link
+                        key={childTitle}
+                        to={childPath}
+                        onClick={() => setMobileOpen(false)}
+                        className="flex items-center justify-center
+                 px-4 sm:px-6 py-3 sm:py-4
+                 text-center text-gray-700
+                 hover:text-blue-600 hover:bg-blue-50
+                 transition-colors duration-200 rounded-lg"
+                      >
+                        {childTitle}
+                      </Link>
+                    );
+                  })}
                 </div>
               )}
             </div>

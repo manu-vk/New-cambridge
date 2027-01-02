@@ -76,3 +76,15 @@ body {
 .hide-scrollbar::-webkit-scrollbar {
   display: none;
 }
+@keyframes event-scroll {
+  from {
+    transform: translateX(0);
+  }
+  to {
+    transform: translateX(-50%);
+  }
+}
+
+.animate-event-scroll {
+  animation: event-scroll 25s linear infinite;
+}

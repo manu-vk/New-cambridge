@@ -1,24 +1,20 @@
-import {
-  BookOpen,
-  GraduationCap,
-  ClipboardCheck,
-  Lightbulb,
-} from "lucide-react";
+import {BookOpen,GraduationCap,ClipboardCheck,Lightbulb,} from "lucide-react";
+
 export const menuItems = [
   {
   title: "Home",
   path: "/",
 },
-  {
-    title: "About Us",
-    children: [
-      "About School",
-      "Vision & Mission",
-      "Management",
-      "Principal's Message",
-      "Chairman'message",
-    ],
-  },
+ {
+  title: "About Us",
+  children: [
+    { title: "About School", path: "/about-school" },
+    { title: "Vision & Mission", path: "/vision-mission" },
+    { title: "Management", path: "/management" },
+    { title: "Principal's Message", path: "/principal-message" },
+    { title: "Chairman's Message", path: "/chairman-message" },
+  ],
+},
   {
     title: "Academics",
     children: [
@@ -102,3 +98,26 @@ export const academicFeatures = [
     accent: "#9333EA",
     icon: Lightbulb,
 },]
+// ------------------------------------
+export const events = [
+    {
+
+        title: "Kannanda Rajyotsava",
+        description: "Marketing kannada formation with pride and joy.",
+    },
+    {
+
+        title: "Science Exhibition",
+        description: "Explore creativity, innovation and scientific ideas.",
+    },
+    {
+
+        title: "Annual Day Celebration",
+        description: "A memorable celebration of student talents.",
+    },
+    {
+
+        title: "Cultural Fest",
+        description: "Showcasing the talents and creativity of our students.",
+    },
+];
